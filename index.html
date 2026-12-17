@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#10131e" />
-    <meta name="description" content="A home for games by Mentalizt. Play Rollsphere in your browser." />
+    <meta name="description" content="Play browser games imagined by Mentalizt and brought to life with AI." />
     <title>Games by Mentalizt</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,10 +18,12 @@
       .brand { display: inline-flex; gap: 11px; align-items: center; color: inherit; text-decoration: none; font-weight: 800; letter-spacing: -.03em; }
       .brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 11px; background: linear-gradient(135deg, #97f0d1, #8ca9ff); color: #121725; font-size: 19px; }
       .eyebrow { color: #9af0d2; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-      main { padding: clamp(52px, 9vw, 100px) 0 90px; }
+      main { padding: clamp(52px, 9vw, 100px) 0 80px; }
       h1 { max-width: 680px; margin: 13px 0 15px; font-size: clamp(42px, 7vw, 74px); line-height: .99; letter-spacing: -.065em; }
-      .intro { max-width: 540px; margin: 0; color: #a6aaba; font-size: 17px; line-height: 1.65; }
-      .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; margin-top: 52px; }
+      .intro { max-width: 590px; margin: 0; color: #a6aaba; font-size: 17px; line-height: 1.65; }
+      .credit { max-width: 590px; margin: 15px 0 0; color: #d7d9e3; font-size: 14px; line-height: 1.6; }
+      .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 28px 24px; margin-top: 48px; }
+      .game-entry { min-width: 0; }
       .game-card { display: block; overflow: hidden; border: 1px solid #ffffff16; border-radius: 22px; background: #191d2a; color: inherit; text-decoration: none; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
       .game-card:hover, .game-card:focus-visible { transform: translateY(-5px); border-color: #9af0d280; box-shadow: 0 18px 55px #0005; outline: none; }
       .cover { display: block; width: 100%; aspect-ratio: 16 / 9; background: #232d42; }
@@ -32,6 +34,13 @@
       .arrow { color: #9af0d2; font-size: 22px; transition: transform .2s ease; }
       .game-card:hover .arrow { transform: translate(3px, -3px); }
       .details p { margin: 9px 0 0; color: #a6aaba; font-size: 14px; line-height: 1.6; }
+      .feedback { margin: 13px 5px 0; padding: 16px 18px; border: 1px solid #ffffff12; border-radius: 16px; background: #151925a8; }
+      .feedback h3 { margin: 0; font-size: 14px; font-weight: 700; }
+      .feedback p { margin: 5px 0 13px; color: #959bad; font-size: 12px; line-height: 1.55; }
+      .feedback-links { display: flex; flex-wrap: wrap; gap: 9px; }
+      .feedback-links a { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border: 1px solid #ffffff20; border-radius: 9px; color: #d9deef; font-size: 12px; font-weight: 700; text-decoration: none; transition: border-color .2s ease, background .2s ease; }
+      .feedback-links a:hover, .feedback-links a:focus-visible { border-color: #9af0d2a0; background: #9af0d211; color: #9af0d2; outline: none; }
+      .feedback-note { margin: 18px 5px 0; color: #7f8497; font-size: 12px; line-height: 1.6; }
       footer { padding: 22px 0 32px; border-top: 1px solid #ffffff12; color: #7f8497; font-size: 13px; }
       @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
     </style>
@@ -45,17 +54,47 @@
       <main>
         <p class="eyebrow">The game shelf</p>
         <h1>Small worlds.<br />Big adventures.</h1>
-        <p class="intro">A growing collection of games made by Mentalizt. Pick a game and jump right in.</p>
+        <p class="intro">A growing collection of games. Pick one and jump right in.</p>
+        <p class="credit">Every game starts with an idea from me; AI tools help bring it to life.</p>
         <section class="games" aria-label="Games">
-          <a class="game-card" href="https://rollsphere.ai.studio/" target="_blank" rel="noopener noreferrer" aria-label="Play Rollsphere in a new tab">
-            <img class="cover" src="assets/rollsphere-cover.svg" alt="A bright sphere rolling across a colorful 3D world" />
-            <div class="details">
-              <span class="tag">3D · Adventure</span>
-              <div class="title-row"><h2>Rollsphere</h2><span class="arrow" aria-hidden="true">↗</span></div>
-              <p>Roll through a living spherical world, explore its biomes, and collect glowing energy orbs.</p>
-            </div>
-          </a>
+          <div class="game-entry">
+            <a class="game-card" href="https://rollsphere.ai.studio/" target="_blank" rel="noopener noreferrer" aria-label="Play Rollsphere in a new tab">
+              <img class="cover" src="assets/rollsphere-cover.svg" alt="A bright sphere rolling across a colorful 3D world" />
+              <div class="details">
+                <span class="tag">3D · Adventure</span>
+                <div class="title-row"><h2>Rollsphere</h2><span class="arrow" aria-hidden="true">↗</span></div>
+                <p>Roll through a living spherical world, explore its biomes, and collect glowing energy orbs.</p>
+              </div>
+            </a>
+            <section class="feedback" aria-labelledby="rollsphere-feedback-title">
+              <h3 id="rollsphere-feedback-title">Help shape Rollsphere</h3>
+              <p>Share an idea or let me know if you find a bug.</p>
+              <div class="feedback-links">
+                <a href="https://github.com/Mentalizt/Rollsphere/issues/new?title=Idea%3A%20Rollsphere&amp;body=What%20would%20you%20like%20to%20see%3F%0A" target="_blank" rel="noopener noreferrer">Suggest an idea</a>
+                <a href="https://github.com/Mentalizt/Rollsphere/issues/new?title=Bug%3A%20Rollsphere&amp;body=What%20happened%3F%0AWhat%20did%20you%20expect%3F%0ASteps%20to%20reproduce%20(if%20known)%3A%0A" target="_blank" rel="noopener noreferrer">Report a bug</a>
+              </div>
+            </section>
+          </div>
+          <div class="game-entry">
+            <a class="game-card" href="https://arenadium.ai.studio/" target="_blank" rel="noopener noreferrer" aria-label="Play Arenadium in a new tab">
+              <img class="cover" src="assets/arenadium-cover.svg" alt="An isometric arena under bright stadium lights" />
+              <div class="details">
+                <span class="tag">3D · Arena racer</span>
+                <div class="title-row"><h2>Arenadium</h2><span class="arrow" aria-hidden="true">↗</span></div>
+                <p>Dash, race, and outmaneuver your rivals in a colorful isometric arena surrounded by a roaring stadium.</p>
+              </div>
+            </a>
+            <section class="feedback" aria-labelledby="arenadium-feedback-title">
+              <h3 id="arenadium-feedback-title">Help shape Arenadium</h3>
+              <p>Share an idea or let me know if you find a bug.</p>
+              <div class="feedback-links">
+                <a href="https://github.com/Mentalizt/Arenadium/issues/new?title=Idea%3A%20Arenadium&amp;body=What%20would%20you%20like%20to%20see%3F%0A" target="_blank" rel="noopener noreferrer">Suggest an idea</a>
+                <a href="https://github.com/Mentalizt/Arenadium/issues/new?title=Bug%3A%20Arenadium&amp;body=What%20happened%3F%0AWhat%20did%20you%20expect%3F%0ASteps%20to%20reproduce%20(if%20known)%3A%0A" target="_blank" rel="noopener noreferrer">Report a bug</a>
+              </div>
+            </section>
+          </div>
         </section>
+        <p class="feedback-note">Feedback is posted publicly on GitHub and stays there so ideas and bug reports are easy to follow. You’ll need a GitHub account to post.</p>
       </main>
       <footer>Made with care by Mentalizt.</footer>
     </div>

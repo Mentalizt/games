@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Arenadium game cover</title>
+  <desc id="desc">A bright isometric arena with two racers competing under stadium lights.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#171b35"/><stop offset="1" stop-color="#513859"/></linearGradient>
+    <linearGradient id="floor" x2=".8" y2="1"><stop stop-color="#e5b16a"/><stop offset="1" stop-color="#b55554"/></linearGradient>
+    <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#fff4a8"/><stop offset="1" stop-color="#ff9e43"/></linearGradient>
+    <linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#9df6ff"/><stop offset="1" stop-color="#4f72ec"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff4cf" stop-opacity=".7"/><stop offset="1" stop-color="#fff4cf" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="180" cy="180" r="165" fill="url(#light)"/><circle cx="790" cy="172" r="175" fill="url(#light)"/>
+  <path d="M0 204q120-119 240 0v103H0Zm720 0q120-119 240 0v103H720Z" fill="#292d4b"/>
+  <path d="M0 225h960v45H0z" fill="#6c5681" opacity=".8"/>
+  <path d="M0 270h960v24H0z" fill="#facb79" opacity=".66"/>
+  <g fill="#f8e8bd" opacity=".88"><circle cx="45" cy="228" r="5"/><circle cx="84" cy="214" r="5"/><circle cx="124" cy="232" r="5"/><circle cx="166" cy="213" r="5"/><circle cx="207" cy="232" r="5"/><circle cx="750" cy="228" r="5"/><circle cx="793" cy="213" r="5"/><circle cx="837" cy="230" r="5"/><circle cx="879" cy="213" r="5"/><circle cx="923" cy="232" r="5"/></g>
+  <path d="M85 324 480 252l395 72-395 158z" fill="url(#floor)" stroke="#ffe0a2" stroke-width="6"/>
+  <path d="m210 347 270-48 270 48-270 52z" fill="none" stroke="#ffeac2" stroke-opacity=".55" stroke-width="4"/>
+  <path d="m326 386 154-27 154 27-154 31z" fill="#773f65" opacity=".42"/>
+  <path d="m365 343 90-18 36 7-90 18zm194 35 71-14 40 8-71 14z" fill="#f8dfa2" opacity=".6"/>
+  <path d="m258 310 44-28 45 12-44 29z" fill="#e9d8fa"/><path d="m302 323 45-29v23l-45 29z" fill="#997fc1"/><path d="m258 310 44 13v23l-44-13z" fill="#baa0d7"/>
+  <path d="m614 294 55-29 46 12-55 30z" fill="#c4f5ff"/><path d="m669 307 46-30v24l-46 29z" fill="#617ce2"/><path d="m614 294 55 13v23l-55-13z" fill="#8296eb"/>
+  <ellipse cx="425" cy="390" rx="58" ry="17" fill="#492e50" opacity=".42"/><ellipse cx="570" cy="370" rx="52" ry="15" fill="#492e50" opacity=".38"/>
+  <circle cx="425" cy="340" r="33" fill="url(#gold)" stroke="#fff0b0" stroke-width="4"/><path d="M403 338q22-30 47-3" fill="none" stroke="#fff7d4" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <circle cx="570" cy="323" r="29" fill="url(#blue)" stroke="#c5fbff" stroke-width="4"/><path d="M550 323q19-27 40-3" fill="none" stroke="#efffff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path d="m346 348-40 20m45-3-47 21" stroke="#fff2bd" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+  <path d="m628 331 36 19m-40 2 44 20" stroke="#c6faff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+</svg>
