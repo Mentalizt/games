@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10131e" />
+    <meta name="description" content="A home for games by Mentalizt. Play Rollsphere in your browser." />
+    <title>Games by Mentalizt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root { color-scheme: dark; font-family: "DM Sans", sans-serif; background: #10131e; color: #f4f4f8; }
+      * { box-sizing: border-box; }
+      body { min-width: 320px; min-height: 100vh; margin: 0; background: radial-gradient(ellipse at 50% -18%, #26314c 0, #10131e 55%); }
+      .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+      header { display: flex; align-items: center; justify-content: space-between; padding: 28px 0; border-bottom: 1px solid #ffffff12; }
+      .brand { display: inline-flex; gap: 11px; align-items: center; color: inherit; text-decoration: none; font-weight: 800; letter-spacing: -.03em; }
+      .brand-mark { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 11px; background: linear-gradient(135deg, #97f0d1, #8ca9ff); color: #121725; font-size: 19px; }
+      .eyebrow { color: #9af0d2; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+      main { padding: clamp(52px, 9vw, 100px) 0 90px; }
+      h1 { max-width: 680px; margin: 13px 0 15px; font-size: clamp(42px, 7vw, 74px); line-height: .99; letter-spacing: -.065em; }
+      .intro { max-width: 540px; margin: 0; color: #a6aaba; font-size: 17px; line-height: 1.65; }
+      .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px; margin-top: 52px; }
+      .game-card { display: block; overflow: hidden; border: 1px solid #ffffff16; border-radius: 22px; background: #191d2a; color: inherit; text-decoration: none; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+      .game-card:hover, .game-card:focus-visible { transform: translateY(-5px); border-color: #9af0d280; box-shadow: 0 18px 55px #0005; outline: none; }
+      .cover { display: block; width: 100%; aspect-ratio: 16 / 9; background: #232d42; }
+      .details { padding: 22px 23px 24px; }
+      .tag { display: inline-block; padding: 5px 9px; border: 1px solid #9af0d244; border-radius: 999px; color: #9af0d2; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+      .title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 13px; }
+      h2 { margin: 0; font-size: 25px; letter-spacing: -.04em; }
+      .arrow { color: #9af0d2; font-size: 22px; transition: transform .2s ease; }
+      .game-card:hover .arrow { transform: translate(3px, -3px); }
+      .details p { margin: 9px 0 0; color: #a6aaba; font-size: 14px; line-height: 1.6; }
+      footer { padding: 22px 0 32px; border-top: 1px solid #ffffff12; color: #7f8497; font-size: 13px; }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="./" aria-label="Games by Mentalizt home"><span class="brand-mark" aria-hidden="true">✦</span><span>Mentalizt Games</span></a>
+        <span class="eyebrow">Play in your browser</span>
+      </header>
+      <main>
+        <p class="eyebrow">The game shelf</p>
+        <h1>Small worlds.<br />Big adventures.</h1>
+        <p class="intro">A growing collection of games made by Mentalizt. Pick a game and jump right in.</p>
+        <section class="games" aria-label="Games">
+          <a class="game-card" href="https://rollsphere.ai.studio/" target="_blank" rel="noopener noreferrer" aria-label="Play Rollsphere in a new tab">
+            <img class="cover" src="assets/rollsphere-cover.svg" alt="A bright sphere rolling across a colorful 3D world" />
+            <div class="details">
+              <span class="tag">3D · Adventure</span>
+              <div class="title-row"><h2>Rollsphere</h2><span class="arrow" aria-hidden="true">↗</span></div>
+              <p>Roll through a living spherical world, explore its biomes, and collect glowing energy orbs.</p>
+            </div>
+          </a>
+        </section>
+      </main>
+      <footer>Made with care by Mentalizt.</footer>
+    </div>
+  </body>
+</html>
